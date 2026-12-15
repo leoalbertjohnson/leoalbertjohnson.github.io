@@ -134,10 +134,12 @@ figcaption { margin-top: 7px; }
 .project-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:36px 32px; margin-top:26px; }
 .related { padding:38px 0 48px; }
 .related h2 { font-size:clamp(28px,3vw,40px); }
-.related-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:22px; margin-top:20px; }
-.related-grid img { width:100%; height:auto; aspect-ratio:1.85; object-fit:contain; background:#fff; margin-bottom:7px; }
+.related-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:22px; margin-top:20px; }
+.related-grid > a { width:75%; justify-self:center; }
+.related-grid img { width:100%; height:auto; aspect-ratio:1; object-fit:cover; background:#fff; margin-bottom:7px; }
 .related-grid a:hover span { text-decoration:underline; text-underline-offset:4px; }
 @media(max-width:760px) { .related-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:520px) { .related-grid { grid-template-columns:1fr; } }
 @media(max-width:650px) { .project-grid { grid-template-columns:1fr; gap:26px; } }
 
 header,.hero { background:white; color:var(--ink); }
